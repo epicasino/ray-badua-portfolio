@@ -11,13 +11,20 @@ export default function About() {
         Hello! I&apos;m a full-stack engineer with expertise in{' '}
         <strong>MongoDB</strong>, <strong>Express</strong>,{' '}
         <strong>React</strong>, and <strong>NodeJS</strong>. I&apos;ve been a
-        programmer for 2 years, with notable proficiency in building scalable
+        programmer for 4 years, with notable proficiency in building scalable
         web applications using modern web technologies and practices.
       </p>
       <br />
       <p>
-        Outside of coding, You&apos;ll catch me rock climbing, spending time
-        with my two dogs, or{' '}
+        Outside of coding, You&apos;ll catch me{' '}
+        <a
+          className="cursor-[url(/svg/instagram.svg),_pointer] hover:underline hover:font-semibold"
+          href="https://www.instagram.com/pebbl.rock/"
+          target="_blank"
+        >
+          rock climbing
+        </a>
+        , spending time with my cat, or{' '}
         <a
           className="cursor-[url(/svg/twitch.svg),_pointer] hover:underline hover:font-semibold"
           href="https://twitch.tv/epicasino"
